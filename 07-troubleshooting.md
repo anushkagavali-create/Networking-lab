@@ -29,6 +29,10 @@
 
 Screenshots: to be added in `screenshots/`.
 
+**Later re-run:** `ping -c 4 8.8.8.8` showed 50% packet loss (2 of 4 packets received) with high latency. This suggests the network connection was unstable during testing.
+
+
+
 ## Platform Limitations (iPad a-Shell)
 These commands are not available in a-Shell, so those steps could not be verified:
 - `route -n get default`: command not found
